@@ -11,25 +11,25 @@ I'm a passionate software developer focused on designing and building modern, sc
 <table >
   <tr>
     <td >
-      <img src="apps/Buy-Coffee/public/images/flutter.png" alt="Flutter" width="50"/>
+      <img src="public/images/flutter.png" alt="Flutter" width="50"/>
     </td>
     <td >
-      <img src="apps/Buy-Coffee/public/images/dart.png" alt="Dart" width="50"/>
+      <img src="/public/images/dart.png" alt="Dart" width="50"/>
     </td>
     <td >
-      <img src="apps/Buy-Coffee/public/images/swiftui.png" alt="SwiftUI" width="50"/>
+      <img src="public/images/swiftui.png" alt="SwiftUI" width="50"/>
     </td>
         <td >
-      <img src="apps/Buy-Coffee/public/images/react.png" alt="React" width="50"/>
+      <img src="public/images/react.png" alt="React" width="50"/>
     </td>
     <td >
-      <img src="apps/Buy-Coffee/public/images/sql.webp" alt="SQL" width="50"/>
+      <img src="public/images/sql.webp" alt="SQL" width="50"/>
     </td>
     <td >
-      <img src="apps/Buy-Coffee/public/images/nodejs.png" alt="Node.js" width="50"/>
+      <img src="public/images/nodejs.png" alt="Node.js" width="50"/>
     </td>
     <td >
-      <img src="apps/Buy-Coffee/public/images/github.png" alt="GitHub" width="50"/>
+      <img src="public/images/github.png" alt="GitHub" width="50"/>
     </td>
   </tr>
     <tr>
