@@ -1,16 +1,68 @@
-## Hi there 👋
+# 👋 Hi, I'm ENG Douglas Oroko
 
-<!--
-**Iconicx-044/Iconicx-044** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer | UI/UX Designer | Web & Mobile Application Developer**
 
-Here are some ideas to get you started:
+I'm a passionate software developer focused on designing and building modern, scalable, and user-friendly applications. I enjoy turning ideas into practical digital experiences through thoughtful UI/UX design, frontend engineering, backend development, and cross-platform technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ My Tech Stack
+
+<table >
+  <tr>
+    <td >
+      <img src="apps/Buy-Coffee/public/images/flutter.png" alt="Flutter" width="50"/>
+    </td>
+    <td >
+      <img src="apps/Buy-Coffee/public/images/dart.png" alt="Dart" width="50"/>
+    </td>
+    <td >
+      <img src="apps/Buy-Coffee/public/images/swiftui.png" alt="SwiftUI" width="50"/>
+    </td>
+        <td >
+      <img src="apps/Buy-Coffee/public/images/react.png" alt="React" width="50"/>
+    </td>
+    <td >
+      <img src="apps/Buy-Coffee/public/images/sql.webp" alt="SQL" width="50"/>
+    </td>
+    <td >
+      <img src="apps/Buy-Coffee/public/images/nodejs.png" alt="Node.js" width="50"/>
+    </td>
+    <td >
+      <img src="apps/Buy-Coffee/public/images/github.png" alt="GitHub" width="50"/>
+    </td>
+  </tr>
+    <tr>
+    <td >
+      Flutter
+    </td>
+    <td >
+      Dart
+    </td>
+    <td >
+      SwiftUI
+    </td>
+    <td>
+      React
+    </td>
+    <td >
+      SQL
+    </td>
+    <td >
+      Node.js
+    </td>
+    <td >
+      GitHub
+    </td>
+</table>
+
+<!-- ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=brightmuk&show_icons=true&theme=radical) -->
+
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Iconicx-044&theme=tokyonight&hide_border=true"
+    alt="Iconicx-044 GitHub contribution streak"
+  />
+</p>
